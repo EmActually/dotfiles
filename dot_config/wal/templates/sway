@@ -1,0 +1,4 @@
+client.focused          {foreground}  {background}  {foreground}  {color5}  		{color6}
+client.focused_inactive {color8}      {background}  {color8}      {color4}  		{color4}
+client.unfocused        {color8}      {background}  {color8}      {color4}  		{color4}
+client.urgent           {color1}      {color1}      {background}  {foreground}  {color1}

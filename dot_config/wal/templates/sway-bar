@@ -1,0 +1,19 @@
+bar {
+
+	position top
+
+	workspace_min_width 30
+
+	height 20
+
+	status_command while date +'%Y-%m-%d %X'; do sleep 1; done
+
+	colors {
+		statusline	{foreground}
+		background	{background}
+		inactive_workspace {background}	{color2}	{foreground}
+		active_workspace	{background}	{color1}	{foreground}
+		focused_workspace	{background}	{color1}	{foreground}
+	}
+
+}
